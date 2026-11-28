@@ -52,3 +52,9 @@ figcaption{
     flex-direction: column;
     align-items: flex-start;
 }
+.navigation {
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+}

@@ -1,0 +1,86 @@
+.navigation{
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+body {
+    max-width: 650px;
+    margin: 100px auto;
+    padding: 0 20px;
+    background-color: hsl(44, 61%, 93%);
+}
+.thoughts-title{
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 50px;
+    font-weight: 120;
+}
+.thoughts-intro{
+    font-family: 'Times New Roman', serif;
+    margin-top: -15px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.767);
+}
+.post-description{
+    font-family: 'Times New Roman', serif;
+    color: rgba(0, 0, 0, 0.767);
+    width: 650px;
+    max-width: 100%;
+    text-align: left;
+}
+.navigation {
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+body {
+    max-width: 650px;
+    margin: 100px auto;
+    padding: 0 20px;
+    background-color: hsl(44, 61%, 93%);
+    font-family: 'Times New Roman', serif;
+}
+
+.thoughts-title {
+    font-style: italic;
+    font-size: 50px;
+    font-weight: 400;
+}
+
+.thoughts-intro {
+    margin-top: -15px;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.767);
+}
+
+
+.post {
+    margin-bottom: 35px;
+}
+
+.post h2 {
+    font-size: 25px;
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.post-description {
+    font-size: 18px;
+    color: rgba(0, 0, 0, 0.767);
+    margin: 4px 0;
+    text-align: left;
+}
+
+.post-metadata {
+    font-size: 14px;
+    color: #777;
+}
+
+hr {
+    border: none;
+    border-top: 0.1px dashed #777;
+    margin: 25px 0;
+}

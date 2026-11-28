@@ -1,0 +1,54 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 75vh;
+    margin: 0;
+    background-color: hsl(44, 61%, 93%);
+}
+.photo-description{
+    font-family: 'Times New Roman', serif;
+    text-align: left;
+    margin-top: 5px;
+    font-size: 20px;
+    font-weight: 20;
+}
+.photo-title{
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 50px;
+    font-weight: 120;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    gap: 30px;
+}
+
+.gallery figure {
+    margin: 0;
+}
+
+.gallery figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;  border-radius: 10px;
+}
+figcaption{
+    font-family: 'Times New Roman', serif;
+    text-align: center;
+    margin-top: 5px;
+    font-size: 20px;
+}
+.gallery .kbai {
+    width: 150px;
+    height: auto;
+    aspect-ratio: auto;
+}
+.photo-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}

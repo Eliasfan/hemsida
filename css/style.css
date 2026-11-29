@@ -1,4 +1,4 @@
-.train {
+ /*.train {
     position: fixed;
     font-size: 25px;
     z-index: 1000;
@@ -52,7 +52,7 @@
         transform: rotate(540deg);
     }
 }
-
+*/
 img {
     width: 500px;
     max-width: 100%;

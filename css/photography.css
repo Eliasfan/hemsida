@@ -21,27 +21,12 @@ body {
     font-weight: 120;
 }
 .gallery {
+    cursor: pointer;
     display: grid;
     grid-template-columns: repeat(3, 350px);
     gap: 30px;
 }
 
-.gallery figure {
-    margin: 0;
-}
-
-.gallery figure img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 3 / 4;
-    object-fit: cover;  border-radius: 10px;
-}
-figcaption{
-    font-family: 'Times New Roman', serif;
-    text-align: center;
-    margin-top: 5px;
-    font-size: 20px;
-}
 .gallery .kbai {
     width: 150px;
     height: auto;
@@ -57,4 +42,32 @@ figcaption{
     top: 5px;
     left: 50%;
     transform: translateX(-50%);
+}
+.gallery figure {
+    margin: 0;
+}
+
+.photo-link {
+    display: block;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.gallery figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.photo-link:hover img {
+    transform: scale(1.07);
+    filter: brightness(0.7);
+}
+figcaption {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 5px;
 }

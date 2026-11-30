@@ -79,8 +79,41 @@ body {
     color: #777;
 }
 
-hr {
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: #777;
+}
+
+.categories button {
+    background: none;
     border: none;
-    border-top: 0.1px dashed #777;
-    margin: 25px 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: 16px;
+    color: #777;
+    cursor: pointer;
+}
+
+.categories button:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+.categories button.active {
+    color: black;
+    font-weight: bold;
+}
+
+.post[hidden] {
+    display: none;
+}
+hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #aaa;
 }

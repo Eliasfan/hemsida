@@ -17,13 +17,22 @@
         <a href="../math-physics/">math & physics</a> /
         <a href="../achievements/">achievements</a>  ]
     </nav>
+        
     <h1 class="thoughts-title">Thoughts</h1>
     <p class="thoughts-intro">This page is basically a blog where I'll post random thoughts, rants and whatnot.</p>
+   <nav class="categories">
+        <button class="active" data-filter="all">All posts</button> /
+        <button data-filter="personal">Personal</button> /
+        <button data-filter="books">Book reviews</button> /
+        <button data-filter="tech">Tech</button> /
+        <button data-filter="music">Music</button>
+</nav>
    <hr>
 <nav>
     <!-- Template -->
     <!-- Blog post template, lägg senaste inläggen först i listan. -->
-<article class="post">
+
+<article class="post" data-category="personal">
     <h2>
         <a href="posts/depression/">Depression</a>
     </h2>
@@ -31,9 +40,11 @@
     <small class="post-metadata">
         <span>Elias Abrahamsson.</span>
         <time datetime="2026-11-28">November 2026.</time>
+        <span><i>Personal</i></span>
     </small>
 </article>
-<article class="post">
+
+<article class="post" data-category="tech">
     <h2>
         <a href="posts/making-the-website">The making of this website</a>
     </h2>
@@ -41,8 +52,20 @@
     <small class="post-metadata">
         <span>Elias Abrahamsson.</span>
         <time datetime="2026-11-28">November 2026.</time>
+        <span><i>Tech</i></span>
     </small>
 </article>
 
+<article class="post" data-category="music">
+
+</article>
+
+<article class="post" data-category="book-reviews">
+
+
+</article>
+
     </nav>
+<script src="../js/filter.js"></script>
 </body>
+</html>
